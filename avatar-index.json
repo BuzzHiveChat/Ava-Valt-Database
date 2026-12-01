@@ -483043,6 +483043,744 @@
       "sourceProviders": [
         "AviSeek"
       ]
+    },
+    {
+      "id": "avtr_6dabc599-8551-4e50-87ef-69ccdb3ba919",
+      "name": "Recently Turned Lost （F）",
+      "author": "Kirbynite",
+      "authorId": "",
+      "description": "Recently Turned Lost （F）",
+      "imageUrl": "https://avtr.icu/proxy/file_fc1a1840-03a0-4192-a82f-7b0ed24bfc57/2/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_fc1a1840-03a0-4192-a82f-7b0ed24bfc57/2/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.829Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_48ff4828-09c4-4183-bf26-d2610a4186ec",
+      "name": "Kanade_v1",
+      "author": "Junip",
+      "authorId": "",
+      "description": "Kanade_v1",
+      "imageUrl": "https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2018-01-10_21-19-07.png",
+      "thumbnailImageUrl": "https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2018-01-10_21-19-07.png",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.828Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_a5bd07f1-9254-4dcc-ae4e-ae6630c37e32",
+      "name": "Cadian Shock Troop ［F］",
+      "author": "Tulip λ",
+      "authorId": "",
+      "description": "Model from Warhammer 40K Tacticus",
+      "imageUrl": "https://avtr.icu/proxy/file_5448cc43-7110-4ec7-a4fa-035a37234691/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_5448cc43-7110-4ec7-a4fa-035a37234691/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.826Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_b7589f2a-4afd-492c-a867-156cbe41f465",
+      "name": "Megaman (blaster meme)",
+      "author": "RTurnip",
+      "authorId": "",
+      "description": "Megaman (blaster meme)",
+      "imageUrl": "https://avtr.icu/proxy/file_9030ddea-dc4e-4e5d-bcc8-12f15f26d46a/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_9030ddea-dc4e-4e5d-bcc8-12f15f26d46a/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.823Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_bf210a84-64ec-418e-b496-55a6372cd6bb",
+      "name": "turnip9",
+      "author": "Robinson",
+      "authorId": "",
+      "description": "turnip9",
+      "imageUrl": "https://avtr.icu/proxy/file_38ac967a-a9cf-4e8e-91d2-fb28f798ae8a/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_38ac967a-a9cf-4e8e-91d2-fb28f798ae8a/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.822Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_28b1664d-4a41-4fd1-9840-ace421f7626b",
+      "name": "Tulip cas skate",
+      "author": "Lilldipper",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.icu/proxy/file_31dd1557-f981-427c-b04b-bf703edc4d45/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_31dd1557-f981-427c-b04b-bf703edc4d45/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.818Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_781fa1b8-de3b-4087-9fb6-cc47b3efd49b",
+      "name": "Burnie Sanders",
+      "author": "DrakeHurley",
+      "authorId": "",
+      "description": "Burnie Sanders",
+      "imageUrl": "https://avtr.icu/proxy/file_737c9bd2-083b-4467-8c34-9c054c8baf59/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_737c9bd2-083b-4467-8c34-9c054c8baf59/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.816Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_7c139ee0-e7b1-4164-a885-0ae9ce42f8f9",
+      "name": "Red Tunic Cat",
+      "author": "Hobo~",
+      "authorId": "",
+      "description": "Red Tunic Cat",
+      "imageUrl": "https://avtr.icu/proxy/file_3052123c-28bb-4a78-9a39-3327723d0ff8/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_3052123c-28bb-4a78-9a39-3327723d0ff8/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.815Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_2f8cda37-6f16-41e8-ae5e-4ef72f61109d",
+      "name": "Coffee Ambassador",
+      "author": "Ternic",
+      "authorId": "",
+      "description": "Now with Latte art and gogolocoǃ",
+      "imageUrl": "https://avtr.icu/proxy/file_6ad69300-5f9c-4035-8b9f-0c3332486872/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_6ad69300-5f9c-4035-8b9f-0c3332486872/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.815Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_9f8c9a20-d426-4bc3-9188-82c425726078",
+      "name": "jack turkis",
+      "author": "Jacksoon8",
+      "authorId": "",
+      "description": "jack turkis",
+      "imageUrl": "https://avtr.icu/proxy/file_37c99c74-241a-4f14-9827-2e12d476a7ff/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_37c99c74-241a-4f14-9827-2e12d476a7ff/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.814Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_0a299b77-7d19-46e0-87c2-b192f0a49f95",
+      "name": "BarryBBenson MK2",
+      "author": "RTurnip",
+      "authorId": "",
+      "description": "Beemovie",
+      "imageUrl": "https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2017-12-20_05-04-56.png",
+      "thumbnailImageUrl": "https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2017-12-20_05-04-56.png",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.812Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_97ed5c21-af6e-428c-9ae5-e7d19ce93f12",
+      "name": "Timmy Turner",
+      "author": "DS_Dav",
+      "authorId": "",
+      "description": "Uh․․․․ internet? ˸p",
+      "imageUrl": "https://avtr.icu/proxy/file_4a7c3088-08d4-432a-be14-f5c9c15622f0/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_4a7c3088-08d4-432a-be14-f5c9c15622f0/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.811Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_bc21592c-3d09-4699-8803-f8c0760846d5",
+      "name": "Tunic-Tarut",
+      "author": "nasty_dusty",
+      "authorId": "",
+      "description": "くさったバナナ",
+      "imageUrl": "https://avtr.icu/proxy/file_f13aa857-8a59-4dd3-bc75-ad04acac931c/4/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_f13aa857-8a59-4dd3-bc75-ad04acac931c/4/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.810Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_53db74e2-538d-420e-8ae8-95fcca8b0301",
+      "name": "Beta C17 cvi_TEST",
+      "author": "Tulip λ",
+      "authorId": "",
+      "description": "Model from the Half life 2 2003 BETA （i think）",
+      "imageUrl": "https://avtr.icu/proxy/file_0c0c5776-2061-45e7-a6fb-7b9322e7430c/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_0c0c5776-2061-45e7-a6fb-7b9322e7430c/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.810Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_11b1a567-cc75-46d7-85bc-1497aa9ab97d",
+      "name": "devy trip",
+      "author": "Mitternachtskatze",
+      "authorId": "",
+      "description": "devy trip",
+      "imageUrl": "https://avtr.icu/proxy/file_bfa3b4f9-090d-464c-adf7-e96ae5d11bd0/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_bfa3b4f9-090d-464c-adf7-e96ae5d11bd0/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.809Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_35a51246-38b0-46da-a172-04bf01f5e782",
+      "name": "Daisy Mae (Consider using https://avtr.zip/avatars)",
+      "author": "Aurusion",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.zip/i/12dd6e88-7622-496d-9053-a52566777171/1/512",
+      "thumbnailImageUrl": "https://avtr.zip/i/12dd6e88-7622-496d-9053-a52566777171/1/512",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.807Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_d3b11796-aaf4-4f4e-962d-6830de39bd18",
+      "name": "Daisy Mae (Consider using https://avtr.zip/avatars)",
+      "author": "Aurusion",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.zip/i/ab20bf2b-bfcc-4085-b9e9-7f6df70fa234/1/512",
+      "thumbnailImageUrl": "https://avtr.zip/i/ab20bf2b-bfcc-4085-b9e9-7f6df70fa234/1/512",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.805Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_743b7d24-9c42-4454-abca-fe11b8c31184",
+      "name": "Turnaikon",
+      "author": "NotAKnitter",
+      "authorId": "",
+      "description": "The fusion between turnip and daikon",
+      "imageUrl": "https://avtr.icu/proxy/file_f4670bdf-f5ff-4a55-86a4-40b7825a52f3/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_f4670bdf-f5ff-4a55-86a4-40b7825a52f3/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.803Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_1aa84bed-b20d-432d-a36d-8f66e285ef55",
+      "name": "Electro Quest",
+      "author": "ELECTR0",
+      "authorId": "",
+      "description": "An optimized version of the turnip for Android",
+      "imageUrl": "https://avtr.icu/proxy/file_f947d743-b873-4988-b1cf-8b9b73a9d54c/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_f947d743-b873-4988-b1cf-8b9b73a9d54c/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "author_quest_fallback",
+      "createdAt": "2026-12-01T22:59:52.802Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_a88360c3-cd10-44fd-82c2-8dfc526630ba",
+      "name": "Turnip SSJ4",
+      "author": "NotAKnitter",
+      "authorId": "",
+      "description": "Turnip SSJ4",
+      "imageUrl": "https://avtr.icu/proxy/file_b2c49983-35fe-41ee-9c11-b716e9117494/3/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_b2c49983-35fe-41ee-9c11-b716e9117494/3/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.801Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_84f13b6c-7249-4a57-9704-32d58f9806c9",
+      "name": "Turnip Head (Consider using https://avtr.zip/avatars)",
+      "author": "Bubs",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.zip/i/d24cad50-3440-48e1-9d51-205e4ba33619/1/512",
+      "thumbnailImageUrl": "https://avtr.zip/i/d24cad50-3440-48e1-9d51-205e4ba33619/1/512",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.801Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_07c79377-c01c-458f-b500-a733c7f3662c",
+      "name": "Suit turnip⁄daikon",
+      "author": "NotAKnitter",
+      "authorId": "",
+      "description": "Suit turnip⁄daikon",
+      "imageUrl": "https://avtr.icu/proxy/file_8fd9cca1-8cfa-4edf-aefc-5e98c9044df8/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_8fd9cca1-8cfa-4edf-aefc-5e98c9044df8/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.800Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_d2cfb410-83df-47c8-9d9e-86513d50c88f",
+      "name": "Turnip Head (Consider using https://avtr.zip/avatars)",
+      "author": "BreededSuperior",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.zip/i/cfd72654-706f-4dc7-8451-e0bb31f8241b/1/512",
+      "thumbnailImageUrl": "https://avtr.zip/i/cfd72654-706f-4dc7-8451-e0bb31f8241b/1/512",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.799Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_c7a08aef-3f30-4a1c-819e-584603203cea",
+      "name": "Turnip Head (Consider using https://avtr.zip/avatars)",
+      "author": "Sissy",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.zip/i/6e327cbb-dcad-414c-bfcf-fe8a5ff69269/1/512",
+      "thumbnailImageUrl": "https://avtr.zip/i/6e327cbb-dcad-414c-bfcf-fe8a5ff69269/1/512",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.798Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_ce7f9a74-9519-4c02-9d8d-e8e316a2d6e0",
+      "name": "Copy Turnip",
+      "author": "NotAKnitter",
+      "authorId": "",
+      "description": "Copy Turnip",
+      "imageUrl": "https://avtr.icu/proxy/file_0d48d5f5-ba4b-419b-8fea-7f2c2045a3af/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_0d48d5f5-ba4b-419b-8fea-7f2c2045a3af/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.797Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_037ca98c-2742-4ab1-af07-9cb387b499cb",
+      "name": "Todd the Turnipǃ (Consider using https://avtr.zip/avatars)",
+      "author": "IcyCoole",
+      "authorId": "",
+      "description": "",
+      "imageUrl": "https://avtr.zip/i/3aee4198-2ee4-4cb5-af79-72cecf7e5c71/1/512",
+      "thumbnailImageUrl": "https://avtr.zip/i/3aee4198-2ee4-4cb5-af79-72cecf7e5c71/1/512",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC",
+        "Android",
+        "iOS"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:59:52.795Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_6822101b-ffe6-418a-9679-19a3cf1de73f",
+      "name": "Fem-Lost",
+      "author": "MoodyMomo",
+      "authorId": "",
+      "description": "Fem-Lost",
+      "imageUrl": "https://avtr.icu/proxy/file_3367ba75-8f61-4168-b7bc-17b4f4d4db10/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_3367ba75-8f61-4168-b7bc-17b4f4d4db10/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:57:53.121Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_b5b06798-7977-41df-9a58-f9fe24071300",
+      "name": "Fem Kemono Shiba Cream P",
+      "author": "Maitake Inu",
+      "authorId": "",
+      "description": "Fem Kemono Shiba Cream-Red",
+      "imageUrl": "https://avtr.icu/proxy/file_59e54ad6-294b-445b-bc8d-e963c45bf518/2/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_59e54ad6-294b-445b-bc8d-e963c45bf518/2/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:57:53.106Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
+    },
+    {
+      "id": "avtr_d8d41ad0-a648-4122-9716-bf25fde160f0",
+      "name": "Fem Nagito",
+      "author": "AzathOphie",
+      "authorId": "",
+      "description": "Fem Nagito",
+      "imageUrl": "https://avtr.icu/proxy/file_720fd7dd-d315-4ed2-b723-82a0e6782cde/1/file",
+      "thumbnailImageUrl": "https://avtr.icu/proxy/file_720fd7dd-d315-4ed2-b723-82a0e6782cde/1/file",
+      "releaseStatus": "public",
+      "searchable": true,
+      "platforms": [
+        "PC"
+      ],
+      "performancePc": "",
+      "performanceAndroid": "",
+      "performanceIos": "",
+      "tags": "",
+      "createdAt": "2026-12-01T22:57:53.097Z",
+      "updatedAt": "",
+      "metadataProvider": "AviSeek",
+      "metadataEvidence": "public catalog platform fields",
+      "sourceProviders": [
+        "AviSeek"
+      ]
     }
   ]
 }
