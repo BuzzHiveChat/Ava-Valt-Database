@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T23:08:55.688Z",
+  "updated": "2026-12-30T21:23:58.375Z",
   "excludedAvatars": [
     {
       "id": "avtr_382346f2-2874-4192-be25-336ada0d9082",
@@ -1240,6 +1240,168 @@
       "proof": "provider-avatar-description-unverified",
       "source": "AviSeek",
       "autoExcludedAt": "2026-12-01T23:08:55.687Z"
+    },
+    {
+      "id": "avtr_d252bd68-0773-4707-8304-090b54d52aa2",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.373Z"
+    },
+    {
+      "id": "avtr_7dc0315c-aa35-4abb-a951-c5ab3e54c012",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.373Z"
+    },
+    {
+      "id": "avtr_70b0e7fb-f237-491d-ab8f-850106a50b1d",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_70a1587d-9f80-44b8-bf6d-b91d9b14d8c1",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_ada81253-d6a2-462d-b71a-cc76aa56a62e",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_7b247667-2a62-4a31-b046-217a2532a638",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_b8d5387f-0426-4dfa-966e-a63f2d7b8e0b",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_d04bd131-5565-42cb-bf4c-21052564eaba",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_226a311e-d1a0-440d-b5c0-73132e4b4996",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_22a22cab-24d6-4a7c-97d7-596529d89b12",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_90b74993-9045-4d3b-8a3a-e6b958bdc612",
+      "marker": "private",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_84e4d59f-dee7-450b-a440-3122cb877126",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.374Z"
+    },
+    {
+      "id": "avtr_06d40bb1-fb8a-414e-97ef-fa0f82577dc5",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.375Z"
+    },
+    {
+      "id": "avtr_49d22ba6-27fd-4fff-9547-7e6419160932",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.375Z"
+    },
+    {
+      "id": "avtr_afc99089-ac6f-44d7-9423-427e180e772d",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.375Z"
+    },
+    {
+      "id": "avtr_aedce97d-3021-4a8a-96b2-e71676fcd04a",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.375Z"
+    },
+    {
+      "id": "avtr_c865061c-8256-44fa-9765-1bbb0cb1a109",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.375Z"
+    },
+    {
+      "id": "avtr_13b0ec7d-9fca-45b2-8dd3-200215bc1961",
+      "marker": "blacklist",
+      "reason": "Avatar description opt-out marker (automatic)",
+      "verifiedBy": "Automatic — not owner verified",
+      "proof": "provider-avatar-description-unverified",
+      "source": "AviSeek",
+      "autoExcludedAt": "2026-12-30T21:23:58.375Z"
     }
   ],
   "excludedCreators": [
