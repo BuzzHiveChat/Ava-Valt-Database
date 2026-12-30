@@ -66,7 +66,8 @@
     "VRCWB": true,
     "NSVR": true,
     "NSVRWorld": true,
-    "AviSeek": true
+    "AviSeek": true,
+    "AvtrZip": true
   },
   "lastRun": "2026-10-07T13:00:03.941Z",
   "lastAdded": 0,
@@ -145,6 +146,6 @@
   "lastQuarantineError": null,
   "currentStage": "STOPPED",
   "stageUpdatedAt": "2026-10-07T13:10:24.355Z",
-  "updatedAt": "2026-12-10T01:09:36.247Z",
+  "updatedAt": "2026-12-30T21:18:23.350Z",
   "lastConflicts": 0
 }
